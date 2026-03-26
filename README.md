@@ -35,6 +35,14 @@ digital signatures, and a TCP Client-Server architecture.
 ## Requirements
 Python 3.x — no external libraries needed
 
+## Screenshots
+
+### Server Dashboard
+![Server Dashboard](screenshots/server_dashboard.png)
+
+### Voter Client
+![Voter Client](screenshots/client_voting.png)
+
 ## Academic Context
 3rd Year Engineering — Introduction to Computer Security
 Academic Year 2025-2026

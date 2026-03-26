@@ -1,11 +1,12 @@
 {
   "results": {
-    "Candidate_A": 2,
+    "Candidate_A": 3,
     "Candidate_B": 0,
     "Candidate_C": 0
   },
   "voted_ids": [
     "ali",
+    "adel",
     "amina"
   ]
 }
